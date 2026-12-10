@@ -39,6 +39,7 @@ RUN \
 # Fetch atom source
 ADD --checksum=sha256:18595358989fa596c92e81658a51dfc4a67aa9a2246c0baaf9c286eab96cde57 https://github.com/uqlibrary/atom/releases/download/2.10.3-20261210-744fcb003cab78dc/atom-2.10.3-20261210-744fcb003cab78dc.tar.gz /atom/
 RUN mkdir -p /atom/src && tar -xvf /atom/atom-2.10.3-20261210-744fcb003cab78dc.tar.gz -C /atom/src/ --strip 1
+
 RUN mkdir -p /atom/src/downloads && mkdir -p /atom/src/uploads && mkdir -p /atom/src/cache && mkdir -p /atom/src/log
 
 # Add custom files

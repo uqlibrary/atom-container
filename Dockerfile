@@ -18,7 +18,7 @@ RUN \
   php8.3-common \
   php8.3-cli \
   php8.3-curl \
-  php8.3-json \
+  php-json \
   php8.3-ldap \
   php8.3-mysql \
   php8.3-opcache \

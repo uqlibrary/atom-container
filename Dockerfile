@@ -18,7 +18,7 @@ RUN \
   php8.3-common \
   php8.3-cli \
   php8.3-curl \
-  php-json \
+  php8.3-json \
   php8.3-ldap \
   php8.3-mysql \
   php8.3-opcache \
@@ -27,8 +27,8 @@ RUN \
   php8.3-mbstring \
   php8.3-xsl \
   php8.3-zip \
-  php-apcu \
-  php-memcache \
+  php8.3-apcu \
+  php8.3-memcache \
   php8.3-fpm \
   fop \
   imagemagick \

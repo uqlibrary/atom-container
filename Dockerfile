@@ -5,6 +5,9 @@ FROM ubuntu:24.04
 #RUN curl -sL "http://keyserver.ubuntu.com/pks/lookup?op=get&search=0x20F802FE798E6857" | gpg --dearmor | tee /usr/share/keyrings/siegfried-archive-keyring.gpg
 #RUN echo "deb [signed-by=/usr/share/keyrings/siegfried-archive-keyring.gpg] https://www.itforarchivists.com/ buster main" | tee -a /etc/apt/sources.list.d/siegfried.list
 
+# Enable Sury
+RUN curl -sSL https://packages.sury.org/php/README.txt | bash
+
 RUN \
   apt-get update && \
   apt-get -y upgrade && \

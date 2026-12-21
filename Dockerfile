@@ -39,8 +39,15 @@ RUN \
   curl \
   wget \
   mysql-client \
-  patch
+  patch \
+  && for tool in php phar phar.phar phpize php-config; do \
+       if [ -e "/usr/bin/${tool}8.3" ]; then \
+         update-alternatives --set "$tool" "/usr/bin/${tool}8.3"; \
+       fi; \
+     done
 #  siegfried
+
+RUN 
 
 # Fetch atom source
 ADD --checksum=sha256:18595358989fa596c92e81658a51dfc4a67aa9a2246c0baaf9c286eab96cde57 https://github.com/uqlibrary/atom/releases/download/2.10.3-20261210-744fcb003cab78dc/atom-2.10.3-20261210-744fcb003cab78dc.tar.gz /atom/
